@@ -2,6 +2,15 @@
 
 **Full Stack Web Developer · Vue.js / Nuxt.js / React Specialist · Python & FastAPI Engineer · Microservices & DevOps**
 
+## ⭐ Featured: [ShadowDev](https://github.com/Majid-Ali-Watto/shadowdev)
+
+**Your Jira tickets, worked on as you.** A self-hosted team server: Claude Code picks up the bugs and tasks
+assigned to each developer, changes the repos, runs the tests in a sandbox, reviews its own change, and opens
+the PR with the developer's own GitHub account. It also answers review comments, fixes failing CI, and takes
+commands in Slack. · [Latest release: v0.3.0](https://github.com/Majid-Ali-Watto/shadowdev/releases/tag/v0.3.0)
+
+`Python` `Claude Code` `Jira` `GitHub` `Slack` `Sandboxed`
+
 ## About
 
 Full Stack Web Developer with <!--experience:2025-09-15~Present,2025-04-25~2025-09-01,2022-10-24~2025-04-25-->**4Y 1M**<!--/experience--> of experience specializing in Vue, React, Node.js, and Express. Proficient in building scalable micro front-end architectures, modernizing legacy systems, and delivering efficient, user-focused solutions. Skilled in optimizing performance and developing reusable components for seamless software delivery.
