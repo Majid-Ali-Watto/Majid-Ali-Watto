@@ -42,7 +42,7 @@ I'm starting LocalhostOnly.tech — a lean, project-based software delivery comp
 - **Contribution-mirror-tool** — [Code](https://github.com/Majid-Ali-Watto/contribution-mirror-tool)<br>
   Copies the timestamps of your work activity (commits, pull requests, reviews) into a separate personal repo as empty commits, so your personal GitHub contribution graph reflects your work without exposing any work code.<br>
   `Python` `Git` `GitHub REST API` `systemd/launchd/Task Scheduler` `vanilla HTML/CSS/JavaScript`
-- **Kharchafy — Group Expense, Loans, and Personal Budget Hub** — [Live](https://kharchafy-khata-application.vercel.app/) · [Code](https://github.com/Majid-Ali-Watto/group-expense-tracker)<br>
+- **Kharchafy — Group Expense, Loans, and Personal Budget Hub** — [Live](https://kharchafy-khata-application.vercel.app/) · [Code](https://github.com/Majid-Ali-Watto/Kharchafy)<br>
   Kharchafy is a Vue 3 + Pinia single-page app for running small-group or household finances. It keeps shared expenses, shared loans, personal loans, and personal salary budgets in one place, backed by Cloud Firestore and Cloudinary for receipt storage. Every sensitive change flows through member approvals, so nothing destructive happens without consensus.<br>
   `HTML` `CSS` `JavaScript` `Vue.js` `Pinia` `Cloud Firestore` `Cloudinary` `Node.js` `Express.js`
 - **YouTube Split Scroll: Comments Left & Docked Player** — [Code](https://github.com/Majid-Ali-Watto/youtube-split-scroll)<br>
@@ -66,7 +66,7 @@ I'm starting LocalhostOnly.tech — a lean, project-based software delivery comp
 - **Linux GUI Command Helper App** — [Code](https://github.com/Majid-Ali-Watto/office-helper-react-vite-electron)<br>
   This project is a React-based GUI application designed to run on Linux systems. It serves as a convenient interface for managing system commands, folder operations, Git repositories, and NPM configurations.<br>
   `React.js` `HTML` `CSS` `JavaScript` `Electron.js` `Node.js`
-- **Mobile - Bandencentrale** — [Live](https://plattebandauto.be/) · [Code](https://github.com/Majid-Ali-Watto/Mobile-Bandencentrale.git)<br>
+- **Mobile - Bandencentrale** — [Live](https://plattebandauto.be/)<br>
   This web app uses Google Maps, Email and WhatsApp Services to order tyres and vehicle related services in Belgium.<br>
   `React.js` `HTML` `CSS` `JavaScript` `TailwindCss` `Yup` `Formik` `Google Maps` `EmailJS`
 
@@ -78,7 +78,7 @@ I'm starting LocalhostOnly.tech — a lean, project-based software delivery comp
 
 ## 📦 npm packages
 
-- **[port-kill-cli (pk / kp)](https://www.npmjs.com/package/@majidev-org/port-kill-cli)** — A fast, zero-dependency, cross-platform CLI to find and kill processes occupying ports on Linux, macOS, and Windows (pk 3000).
+- **[cross-port-kill](https://www.npmjs.com/package/cross-port-kill)** — A fast, zero-dependency, cross-platform CLI to find and kill processes occupying ports on Linux, macOS, and Windows (pk 3000).
 - **[Circle-Loader](https://www.npmjs.com/package/circle-loader)** — Circle-loader is a simple, lightweight loader component for React and JavaScript applications. It allows you to easily display a loading spinner while data is being fetched or processed, ensuring a smooth user experience.
 
 ## ✍️ Writing
