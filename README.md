@@ -1,99 +1,34 @@
 # Hi, I'm Majid Ali 👋
 
-**Full Stack Web Developer · Vue.js / Nuxt.js / React Specialist · Python & FastAPI Engineer · Microservices & DevOps**
+**Senior Software Engineer · Vue / Nuxt / React · Python / FastAPI**
 
-## ⭐ Featured: [ShadowDev](https://github.com/Majid-Ali-Watto/shadowdev)
+I build web apps end to end, from Vue and React front ends to FastAPI and Node.js services, with <!--experience:2025-09-15~Present,2025-04-25~2025-09-01,2022-10-24~2025-04-25-->**4Y 1M**<!--/experience--> of professional experience. Based in Islamabad, Pakistan.
 
-**Your Jira tickets, worked on as you.** A self-hosted team server: Claude Code picks up the bugs and tasks
-assigned to each developer, changes the repos, runs the tests in a sandbox, reviews its own change, and opens
-the PR with the developer's own GitHub account. It also answers review comments, fixes failing CI, and takes
-commands in Slack. · [Latest release: v0.3.0](https://github.com/Majid-Ali-Watto/shadowdev/releases/tag/v0.3.0)
+## Projects
 
-`Python` `Claude Code` `Jira` `GitHub` `Slack` `Sandboxed`
+- **[ShadowDev](https://github.com/Majid-Ali-Watto/shadowdev)**: a self-hosted team server that turns Jira tickets into tested pull requests with Claude Code, running each change's tests in a sandbox. [Design decisions](https://github.com/Majid-Ali-Watto/shadowdev#design-decisions)<br>
+  `Python` `SQLite` `Jira` `GitHub` `Slack`
+- **Kharchafy**: splits group expenses and tracks shared loans and personal budgets, in English and Urdu, on the web and Android. [Live](https://kharchafy-khata-application.vercel.app/) · [Details](https://github.com/Majid-Ali-Watto/Kharchafy) (source is private)<br>
+  `Vue 3` `Pinia` `Firestore` `Node.js`
+- **[Dockcrate](https://github.com/Majid-Ali-Watto/Dockcrate)**: generates Dockerfiles, Compose files, CI/CD pipelines and deployment configs from a CLI or web app. [Live](https://dockcrate.vercel.app/)<br>
+  `Next.js` `React` `Node.js` `Docker`
+- **[API Mock Manager](https://github.com/Majid-Ali-Watto/api-mock-manager-extension)**: a Chrome extension that mocks fetch, XHR, WebSocket and SSE responses, so you can build without a backend.<br>
+  `Vue` `JavaScript` `Manifest V3`
 
-## About
+**On npm:** [circle-loader](https://www.npmjs.com/package/circle-loader) ![circle-loader downloads per month](https://img.shields.io/npm/dm/circle-loader) · [cross-port-kill](https://www.npmjs.com/package/cross-port-kill) ![cross-port-kill downloads per month](https://img.shields.io/npm/dm/cross-port-kill)
 
-Full Stack Web Developer with <!--experience:2025-09-15~Present,2025-04-25~2025-09-01,2022-10-24~2025-04-25-->**4Y 1M**<!--/experience--> of experience specializing in Vue, React, Node.js, and Express. Proficient in building scalable micro front-end architectures, modernizing legacy systems, and delivering efficient, user-focused solutions. Skilled in optimizing performance and developing reusable components for seamless software delivery.
+## Main stack
 
-## 🚀 Building [LocalhostOnly.tech](https://localhostonly-tech.vercel.app/)
+**Front end:** Vue · Nuxt · React · Next.js · TypeScript<br>
+**Back end:** Python · FastAPI · Node.js · Express · Kafka · gRPC<br>
+**Data and infra:** PostgreSQL · SQL Server · MongoDB · Redis · Docker · GitHub Actions
 
-**Full Stack Software Delivery Company** · _Launching Soon_
+## Experience
 
-I'm starting LocalhostOnly.tech — a lean, project-based software delivery company for founders and operations teams who need senior full-stack execution without the overhead of a large agency. We build reliable web apps, backend APIs, and DevOps pipelines, and stay on for launch support after ship.
-
-`Vue` `React` `Node` `Express` `PostgreSQL` `MongoDB` `Vercel` `MySql` `FastAPI`
-
-## 💼 Experience
-
-- **Senior Software Engineer (I)** · AZM Developement, Islamabad · Sep 2025 – Present (<!--duration:2025-09-15~Present-->1Y 3M<!--/duration-->)
+- **Senior Software Engineer (I)** · AZM Development, Islamabad · Sep 2025 – Present (<!--duration:2025-09-15~Present-->1Y 3M<!--/duration-->)
 - **Full Stack Web Developer** · Aslase Pvt Ltd, Lahore · Apr 2025 – Sep 2025 (<!--duration:2025-04-25~2025-09-01-->0Y 4M<!--/duration-->)
 - **Full Stack Web Developer** · Teresol Pvt Ltd, Islamabad · Oct 2022 – Apr 2025 (<!--duration:2022-10-24~2025-04-25-->2Y 6M<!--/duration-->)
 
-## 🛠️ Skills
+## Contact
 
-**Front-End:** React.js · Vue.js · JavaScript · TypeScript · CSS3 · HTML5 · Tailwind CSS · Redux Toolkit · Zustand · Pinia · Vuex · Micro Frontend · Next.js · Nuxt · Electron.js · React Native · Chrome Extensions · Vite · Webpack<br>
-**Back-End:** Node.js · Express.js · Python · FastAPI · gRPC · Micro Services · JWT Auth<br>
-**DataBase:** PostgreSQL · MySQL · MSSQL · MongoDB · Elasticsearch · SQLAlchemy · Firebase · Supabase · Cloudinary<br>
-**Infra & DevOps:** Docker · Redis · Kafka · Kong API Gateway · Prometheus · Grafana · ELK Stack · GitHub Actions · Azure DevOps<br>
-**Version Control:** Git · GitHub · GitLab · CI/CD
-
-## 📂 Projects
-
-- **Contribution-mirror-tool** — [Code](https://github.com/Majid-Ali-Watto/contribution-mirror-tool)<br>
-  Copies the timestamps of your work activity (commits, pull requests, reviews) into a separate personal repo as empty commits, so your personal GitHub contribution graph reflects your work without exposing any work code.<br>
-  `Python` `Git` `GitHub REST API` `systemd/launchd/Task Scheduler` `vanilla HTML/CSS/JavaScript`
-- **Kharchafy — Group Expense, Loans, and Personal Budget Hub** — [Live](https://kharchafy-khata-application.vercel.app/) · [Code](https://github.com/Majid-Ali-Watto/Kharchafy)<br>
-  Kharchafy is a Vue 3 + Pinia single-page app for running small-group or household finances. It keeps shared expenses, shared loans, personal loans, and personal salary budgets in one place, backed by Cloud Firestore and Cloudinary for receipt storage. Every sensitive change flows through member approvals, so nothing destructive happens without consensus.<br>
-  `HTML` `CSS` `JavaScript` `Vue.js` `Pinia` `Cloud Firestore` `Cloudinary` `Node.js` `Express.js`
-- **YouTube Split Scroll: Comments Left & Docked Player** — [Code](https://github.com/Majid-Ali-Watto/youtube-split-scroll)<br>
-  Fixes YouTube's watch page: comments back under the video, independent left/right scrolling, and the player, title and actions stay docked on the right while you read comments.<br>
-  `CSS` `JavaScript` `Extension`
-- **ShadowDev** — [Code](https://github.com/Majid-Ali-Watto/shadowdev)<br>
-  An AI team server that automates Jira workflows. Using Claude Code, it analyzes assigned tasks, modifies repos, and runs sandbox tests. It then opens a PR using the developer's own GitHub token. Multi-account mapping links any personal or office Jira, GitHub, and Anthropic credentials to specific project database rows per developer.<br>
-  `Python` `JavaScript` `CSS` `Claude` `Jira` `Github` `Slack`
-- **Dockcrate — Docker & CI/CD Generator** — [Live](https://dockcrate.vercel.app/) · [Code](https://github.com/Majid-Ali-Watto/Dockcrate)<br>
-  A CLI and web app that generates Dockerfiles, Docker Compose, CI/CD pipelines, and deployment configs for new projects. Choose from popular stacks and providers, preview the files, then copy or download them—or write them into a project folder with the CLI.<br>
-  `Node.js` `Next.js` `React` `JavaScript` `Docker` `CI/CD`
-- **Flow Recorder** — [Code](https://github.com/Majid-Ali-Watto/flow-recorder-fe-and-apis)<br>
-  A Chrome extension that records API network traffic and frontend user interactions — with optional screenshots and video — and lets you view, search, filter, and export the results.<br>
-  `HTML` `CSS` `JavaScript`
-- **API Mock Manager** — [Code](https://github.com/Majid-Ali-Watto/api-mock-manager-extension)<br>
-  A Chrome Manifest V3 extension for mocking API responses directly in the browser. It is built for frontend development, testing, and debugging when the real backend is unavailable, unstable, or not ready yet.<br>
-  `HTML` `CSS` `JavaScript` `Vue.js` `IndexedDB`
-- **Docker Control Panel** — [Code](https://github.com/Majid-Ali-Watto/docker-control-panel-linux)<br>
-  A graphical Docker manager for Linux — control containers, images, volumes, networks, Compose projects, and live stats without typing docker commands.<br>
-  `Python` `PyQt5` `Docker` `Shell`
-- **Linux GUI Command Helper App** — [Code](https://github.com/Majid-Ali-Watto/office-helper-react-vite-electron)<br>
-  This project is a React-based GUI application designed to run on Linux systems. It serves as a convenient interface for managing system commands, folder operations, Git repositories, and NPM configurations.<br>
-  `React.js` `HTML` `CSS` `JavaScript` `Electron.js` `Node.js`
-- **Mobile - Bandencentrale** — [Live](https://plattebandauto.be/)<br>
-  This web app uses Google Maps, Email and WhatsApp Services to order tyres and vehicle related services in Belgium.<br>
-  `React.js` `HTML` `CSS` `JavaScript` `TailwindCss` `Yup` `Formik` `Google Maps` `EmailJS`
-
-## 🧰 Services
-
-- **Full Stack Web Development** — End-to-end web applications using Vue.js, Nuxt.js (SSR), React, and TypeScript on the frontend — paired with Python/FastAPI backends and full CI/CD pipeline setup.
-- **API & Microservices** — Design and build RESTful and gRPC microservices with Python/FastAPI. Event-driven architecture with Apache Kafka, API gateway management with Kong, and Redis caching layers.
-- **Database & Infrastructure** — Database design and optimization with MSSQL, SQLAlchemy ORM, Redis, and Elasticsearch. Infrastructure setup with Docker, Prometheus, Grafana, and ELK Stack for full observability.
-
-## 📦 npm packages
-
-- **[cross-port-kill](https://www.npmjs.com/package/cross-port-kill)** — A fast, zero-dependency, cross-platform CLI to find and kill processes occupying ports on Linux, macOS, and Windows (pk 3000).
-- **[Circle-Loader](https://www.npmjs.com/package/circle-loader)** — Circle-loader is a simple, lightweight loader component for React and JavaScript applications. It allows you to easily display a loading spinner while data is being fetched or processed, ensuring a smooth user experience.
-
-## ✍️ Writing
-
-- [Pure Function](https://medium.com/@majid.teresol/pure-function-dfbdde700777)
-- [Software Engineering Principles](https://medium.com/@majid.teresol/software-engineering-principles-bd9cdeca6402)
-- [Library VS Framework vs Package](https://medium.com/@majid.teresol/library-vs-framework-vs-package-e3663f8f2412)
-
-## 📫 Reach me
-
-[LinkedIn](https://www.linkedin.com/in/majid-ali-074b97245/) · [Github](https://github.com/Majid-Ali-Watto) · [Email](mailto:majidaliqau@gmail.com) · [Whatsapp](https://wa.me/923275065850) · [Medium](https://medium.com/@majid.teresol) · [Upwork](https://www.upwork.com/freelancers/~018c214d3139f0f30e) · [LocalhostOnly.tech](https://localhostonly-tech.vercel.app/)
-
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Majid-Ali-Watto&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Majid-Ali-Watto&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-<sub>Generated from my portfolio, [majidev.netlify.app](https://majidev.netlify.app).</sub>
+[Portfolio](https://majidev.netlify.app) · [LinkedIn](https://www.linkedin.com/in/majid-ali-074b97245/) · [Email](mailto:majidaliqau@gmail.com)
